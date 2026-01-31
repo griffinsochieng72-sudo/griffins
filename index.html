@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Griffins Ochieng - Junior Web Developer</title>
+    <link rel="icon" href="./images/griffins.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="./images/griffins.jpeg" alt="Griffins Ochieng Logo" class="logo-image">
+                    <span>Griffins Ochieng</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Me</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active"
+                style="background-image: linear-gradient(135deg, rgba(102, 126, 234, 0.7) 0%, rgba(118, 75, 162, 0.7) 100%), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&h=1080&fit=crop');">
+                <div class="slide-content">
+                    <h1 class="slide-title">Hi, I'm Griffins Ochieng</h1>
+                    <p class="slide-subtitle">Junior Web Developer | Creating Digital Experiences</p>
+                    <a href="#about" class="cta-button">Learn More</a>
+                </div>
+            </div>
+            <div class="slide"
+                style="background-image: linear-gradient(135deg, rgba(240, 147, 251, 0.7) 0%, rgba(245, 87, 108, 0.7) 100%), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&h=1080&fit=crop');">
+                <div class="slide-content">
+                    <h1 class="slide-title">Web Development</h1>
+                    <p class="slide-subtitle">Building responsive & modern websites</p>
+                    <a href="#skills" class="cta-button">View My Skills</a>
+                </div>
+            </div>
+            <div class="slide"
+                style="background-image: linear-gradient(135deg, rgba(79, 172, 254, 0.7) 0%, rgba(0, 242, 254, 0.7) 100%), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&h=1080&fit=crop');">
+                <div class="slide-content">
+                    <h1 class="slide-title">Let's Create Together</h1>
+                    <p class="slide-subtitle">Ready to bring your ideas to life</p>
+                    <a href="#contact" class="cta-button">Get In Touch</a>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-button prev-button" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-button next-button" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Slider Indicators -->
+            <div class="slider-indicators">
+                <span class="indicator active" onclick="currentSlide(0)"></span>
+                <span class="indicator" onclick="currentSlide(1)"></span>
+                <span class="indicator" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="./images/griffins.jpeg" alt="Griffins Ochieng - Junior Web Developer"
+                        class="profile-image">
+                </div>
+                <div class="about-text-wrapper">
+                    <div class="about-text">
+                        <p>
+                            I'm a passionate junior web developer dedicated to creating beautiful, functional, and
+                            user-friendly web applications. With a strong foundation in HTML, CSS, and JavaScript, I'm
+                            committed to continuous learning and growth in the tech industry.
+                        </p>
+                        <p>
+                            My journey in web development has taught me the importance of clean code, responsive design,
+                            and exceptional user experience. I thrive in collaborative environments and love turning
+                            complex problems into simple, elegant solutions.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me exploring new web technologies, contributing to
+                            open-source projects, or sharing my knowledge with the developer community.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+
+            <!-- Skills Navigation Tabs -->
+            <div class="skills-tabs">
+                <button class="skill-tab active" onclick="showSkillCategory(0)">
+                    <i class="fas fa-code"></i> Frontend Development
+                </button>
+                <button class="skill-tab" onclick="showSkillCategory(1)">
+                    <i class="fas fa-tools"></i> Frameworks & Tools
+                </button>
+                <button class="skill-tab" onclick="showSkillCategory(2)">
+                    <i class="fas fa-star"></i> Additional Skills
+                </button>
+            </div>
+
+            <!-- Skills Content Container -->
+            <!-- Skills Content Container -->
+            <div class="skills-content">
+                <!-- Frontend Skills -->
+                <div class="skill-category-content active" id="category-0">
+                    <div class="sub-skills-nav">
+                        <button class="sub-skill-tab active" onclick="showSubSkill(0, 0)">HTML5</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(0, 1)">CSS3</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(0, 2)">JavaScript</button>
+                    </div>
+                    <div class="sub-skills-display">
+                        <div class="skill-item active" id="skill-0-0">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5</span>
+                            </div>
+                            <p class="skill-description">Creating semantic, accessible, and well-structured markup for
+                                modern web applications</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Semantic HTML5 Elements</li>
+                                    <li>Forms & Validation</li>
+                                    <li>Accessibility (ARIA)</li>
+                                    <li>SEO Best Practices</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Advanced - 90%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-0-1">
+                            <div class="skill-header">
+                                <span class="skill-name">CSS3</span>
+                            </div>
+                            <p class="skill-description">Advanced styling, animations, flexbox, grid layouts, and
+                                responsive design techniques</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Flexbox & Grid Layouts</li>
+                                    <li>CSS Variables & Animations</li>
+                                    <li>Responsive Media Queries</li>
+                                    <li>Preprocessors (SASS)</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Advanced - 85%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-0-2">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                            </div>
+                            <p class="skill-description">DOM manipulation, ES6+, asynchronous programming, and building
+                                interactive user interfaces</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>ES6+ Features</li>
+                                    <li>DOM Manipulation</li>
+                                    <li>Async/Await & Promises</li>
+                                    <li>Event Handling</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Intermediate - 80%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Framework Skills -->
+                <div class="skill-category-content" id="category-1">
+                    <div class="sub-skills-nav">
+                        <button class="sub-skill-tab active" onclick="showSubSkill(1, 0)">React</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(1, 1)">Responsive Design</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(1, 2)">Version Control (Git)</button>
+                    </div>
+                    <div class="sub-skills-display">
+                        <div class="skill-item active" id="skill-1-0">
+                            <div class="skill-header">
+                                <span class="skill-name">React</span>
+                            </div>
+                            <p class="skill-description">Building component-based applications with hooks, state
+                                management, and modern React patterns</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Functional Components</li>
+                                    <li>React Hooks</li>
+                                    <li>State Management</li>
+                                    <li>React Router</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Intermediate - 75%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-1-1">
+                            <div class="skill-header">
+                                <span class="skill-name">Responsive Design</span>
+                            </div>
+                            <p class="skill-description">Creating mobile-first designs that work seamlessly across all
+                                devices and screen sizes</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Mobile-First Approach</li>
+                                    <li>Fluid Typography</li>
+                                    <li>Flexible Images</li>
+                                    <li>Cross-Browser Compatibility</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Advanced - 85%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-1-2">
+                            <div class="skill-header">
+                                <span class="skill-name">Version Control (Git)</span>
+                            </div>
+                            <p class="skill-description">Managing code repositories, branching strategies, and
+                                collaborative development workflows</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Git Basics (Push, Pull, Commit)</li>
+                                    <li>Branching & Merging</li>
+                                    <li>Pull Requests</li>
+                                    <li>Conflict Resolution</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Intermediate - 80%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Skills -->
+                <div class="skill-category-content" id="category-2">
+                    <div class="sub-skills-nav">
+                        <button class="sub-skill-tab active" onclick="showSubSkill(2, 0)">UI/UX Design</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(2, 1)">Problem Solving</button>
+                        <button class="sub-skill-tab" onclick="showSubSkill(2, 2)">Communication</button>
+                    </div>
+                    <div class="sub-skills-display">
+                        <div class="skill-item active" id="skill-2-0">
+                            <div class="skill-header">
+                                <span class="skill-name">UI/UX Design</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 78%"></div>
+                            </div>
+                            <p class="skill-description">Designing user-friendly interfaces with focus on user
+                                experience and visual aesthetics</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Wireframing & Prototyping</li>
+                                    <li>Color Theory & Typography</li>
+                                    <li>User Research Basics</li>
+                                    <li>Accessibility Standards</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>intermediate - 78%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 78%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-2-1">
+                            <div class="skill-header">
+                                <span class="skill-name">Problem Solving</span>
+                            </div>
+                            <p class="skill-description">Analyzing complex problems and implementing efficient, scalable
+                                solutions quickly</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Algorithmic Thinking</li>
+                                    <li>Debugging Techniques</li>
+                                    <li>Performance Optimization</li>
+                                    <li>Logical Reasoning</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Advanced - 90%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-item" id="skill-2-2">
+                            <div class="skill-header">
+                                <span class="skill-name">Communication</span>
+                            </div>
+                            <p class="skill-description">Collaborating effectively within agile teams and articulating
+                                technical concepts to non-technical stakeholders</p>
+                            <div class="skill-details">
+                                <h4>Key Competencies</h4>
+                                <ul>
+                                    <li>Technical Writing</li>
+                                    <li>Active Listening</li>
+                                    <li>Team Collaboration</li>
+                                    <li>Presentation Skills</li>
+                                </ul>
+                                <div class="proficiency-container">
+                                    <div class="proficiency-label">
+                                        <span>Proficiency</span>
+                                        <span>Advanced - 95%</span>
+                                    </div>
+                                    <div class="proficiency-bar">
+                                        <div class="proficiency-progress" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>⁠griffinsochieng72@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>⁠+254-757279576</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-card">
+                        <h3 class="form-title">Send Me a Message</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Griffins Ochieng</h4>
+                    <p>Junior Web Developer passionate about creating modern web experiences.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <div class="social-links">
+                        <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Griffins Ochieng. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
